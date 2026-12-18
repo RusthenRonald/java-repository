@@ -13,6 +13,8 @@ public class Aula05EstruturasCondicionais02 {
             categoria = "Infantil";
         } else if (idade>=15 && idade <18){
             categoria="Juvenil";
+        } else{
+            categoria="Adulto";
         }
         System.out.println(categoria);
     }
